@@ -30,6 +30,7 @@ import { ExitNodeDropdownButton } from "@/modules/exit-node/ExitNodeDropdownButt
 import { useIntegrations } from "@/modules/integrations/edr/useIntegrations";
 import { isSSHSupportedOnOS } from "@/modules/remote-access/osSupport";
 import { RDPButton } from "@/modules/remote-access/rdp/RDPButton";
+import { RustDeskButton } from "@/modules/remote-access/rustdesk/RustDeskButton";
 import { SSHButton } from "@/modules/remote-access/ssh/SSHButton";
 import { VNCButton } from "@/modules/remote-access/vnc/VNCButton";
 import InlineLink from "@components/InlineLink";
@@ -254,6 +255,7 @@ export default function PeerActionCell() {
               <DropdownMenuSeparator />
               <SSHButton peer={peer} isDropdown={true} />
               <RDPButton peer={peer} isDropdown={true} />
+              <RustDeskButton peer={peer} isDropdown={true} />
               <VNCButton peer={peer} isDropdown={true} />
             </>
           )}

@@ -72,6 +72,7 @@ import { PeerEditIPModal } from "@/modules/peer/PeerEditIPModal";
 import { PeerSSHToggle } from "@/modules/peer/PeerSSHToggle";
 import { isSSHSupportedOnOS } from "@/modules/remote-access/osSupport";
 import { RDPButton } from "@/modules/remote-access/rdp/RDPButton";
+import { RustDeskButton } from "@/modules/remote-access/rustdesk/RustDeskButton";
 import { SSHButton } from "@/modules/remote-access/ssh/SSHButton";
 import { VNCButton } from "@/modules/remote-access/vnc/VNCButton";
 import { PeerExpirationSettings } from "@/modules/peer/PeerExpirationSettings";
@@ -499,6 +500,7 @@ const PeerOverviewTabContent = () => {
             <div className="flex gap-3">
               <SSHButton peer={peer} />
               <RDPButton peer={peer} />
+              <RustDeskButton peer={peer} />
               <VNCButton peer={peer} />
             </div>
           </div>
